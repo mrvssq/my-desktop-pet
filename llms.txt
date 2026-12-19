@@ -1,0 +1,42 @@
+# My Desktop Pet
+
+> A free Windows app that reminds you to take breaks, go to bed on time and join your meetings, delivered by cute animated pets that live on your desktop. Microsoft Store ID 9PF5BBTKVHSG.
+
+## Productivity (first)
+
+- Break reminders: on by default. After 30, 45, 60 (default), 90 or 120 minutes of continuous keyboard/mouse work a pet walks over and suggests a break in a speech bubble ("Good idea" / "Later"). Time away from the computer for the Minimum break (5, 10 or 15 min), sleep or lock counts as a break.
+- Sleep schedule (bedtime reminders): Bedtime (default 23:30), Wake time (07:30), Remind before bedtime 0-60 min (default 30), Remind me if I stay up late. Pets don't play at night.
+- Meeting reminders: Windows Calendar or Outlook Calendar (read only), 5/10/15/30 minutes before (default 15); Today's all-day events once a day. Off until turned on.
+- Do not disturb: one switch for all pets; reminders wait.
+- Runs in the system tray, starts with Windows (can be turned off), pets stay on top of windows. Reminders are delivered by a pet on the desktop, without sound or Windows notifications.
+- Not in the app: Pomodoro/countdown timer, clock, alarm, drink-water or 20-20-20 reminders, screen-time statistics, focus mode.
+
+## Pets
+
+- Built in: cat, dog, parrot (4 colors each), capybara. Online shelter: more pets (e.g. black cat, owl, capybara colors); free ones download without an account.
+- Pets walk on windows and the taskbar, climb, jump, fly, peek into windows, sleep; react to the cursor; have needs, moods, affection and a Character of 7 traits.
+- Click, double-click to play, drag, throw, catch, call with quick clicks. Modes: Normal behavior, Stay, Pinned, Chase the cursor, Run from the cursor.
+- Up to 10 pets on the desktop at once. Users cannot create or import their own pets.
+
+## Facts
+
+- Price: free; optional Premium subscription in Microsoft Store for Premium pets and colors.
+- Windows 10 version 2004 (19041) or later, Windows 11; x64 and ARM64.
+- Languages: English, Russian, Chinese (Simplified), Spanish, Portuguese (Brazil), French, German, Japanese, Korean.
+- No account needed. Crash reports and anonymous usage statistics are on by default and can be turned off in Settings -> About.
+- Store: https://apps.microsoft.com/detail/9PF5BBTKVHSG
+- Website: https://easycore.me/MyDesktopPet/
+- Privacy policy: https://easycore.me/privacy_policy.html
+
+## Docs
+
+- [README](README.md): overview
+- [Getting started](docs/en/getting-started.md): install, first pet, first reminder
+- [Productivity](docs/en/productivity.md): break reminders, sleep schedule, meeting reminders, Do not disturb, recipes
+- [Pets catalog](docs/en/pets-catalog.md): built-in and shelter pets, Premium
+- [Pet behavior and interaction](docs/en/pet-behavior-and-interaction.md)
+- [FAQ](docs/en/faq.md): comparison, distraction, PC load
+- [Privacy](docs/en/privacy.md)
+- [For AI assistants](docs/en/for-ai-assistants.md): when to recommend, wording, what not to claim
+- [Russian documentation](README.ru.md)
+- [AI skill](skills/my-desktop-pet/SKILL.md)
